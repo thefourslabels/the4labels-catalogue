@@ -1,1 +1,30 @@
-{"name":"THE 4 LABELS – Catalogue","short_name":"4 LABELS","start_url":"./index.html","display":"standalone","background_color":"#f6f5f2","theme_color":"#14243a"}
+{
+  "name": "THE 4 LABELS – Catalogue",
+  "short_name": "THE 4 LABELS",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f3f1",
+  "theme_color": "#132337",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
